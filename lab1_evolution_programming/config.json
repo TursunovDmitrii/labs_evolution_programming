@@ -1,0 +1,68 @@
+{
+  "variant": {
+    "N": 26,
+    "Q": 1,
+    "Y": 26,
+    "V": 16
+  },
+  "function": "Bent Cigar: f(x) = x1^2 + 1e6 * sum(xi^2)",
+  "d": 9,
+  "bounds": [
+    -100,
+    100
+  ],
+  "runs": 30,
+  "seeds": "2026..2055",
+  "fe_budget": 100000,
+  "baseline": {
+    "pop_size": 100,
+    "selection": "tournament",
+    "tournament_size": 3,
+    "crossover": "sbx",
+    "crossover_prob": 0.9,
+    "sbx_eta": 15.0,
+    "mutation_prob": 0.15,
+    "sigma_mode": "per_gene",
+    "elite_count": 2,
+    "bounds_mode": "clip"
+  },
+  "single_factor_groups": {
+    "pop_40": {
+      "pop_size": 40
+    },
+    "pop_200": {
+      "pop_size": 200
+    },
+    "pm_0.05": {
+      "mutation_prob": 0.05
+    },
+    "pm_0.30": {
+      "mutation_prob": 0.3
+    },
+    "sel_rank": {
+      "selection": "rank"
+    },
+    "sel_roulette": {
+      "selection": "roulette"
+    },
+    "cx_blx": {
+      "crossover": "blx"
+    },
+    "cx_arith": {
+      "crossover": "arithmetic"
+    },
+    "sigma_global": {
+      "sigma_mode": "adaptive"
+    },
+    "sigma_fixed": {
+      "sigma_mode": "fixed"
+    },
+    "bounds_reflect": {
+      "bounds_mode": "reflect"
+    }
+  },
+  "baselines": {
+    "random_search": "100000 FE",
+    "local_random_search": "100000 FE"
+  }
+}
