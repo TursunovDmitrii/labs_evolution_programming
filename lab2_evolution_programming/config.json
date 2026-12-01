@@ -1,0 +1,56 @@
+{
+  "variant": {
+    "N": 26,
+    "Q": 1,
+    "Y": 26,
+    "V": 16
+  },
+  "problem": "graph coloring, chi = 7",
+  "instance": "data/graph_n40_p040_s1.json",
+  "instance_generation": {
+    "n": 40,
+    "p": 0.4,
+    "seed": 1
+  },
+  "runs": 30,
+  "seeds": "2026..2055",
+  "fe_budget": 60000,
+  "baseline": {
+    "pop_size": 100,
+    "k_max": 8,
+    "lam": 20.0,
+    "selection": "tournament",
+    "tournament_size": 3,
+    "crossover": "ux",
+    "crossover_prob": 0.9,
+    "mutation": "targeted",
+    "mutation_prob": 0.25,
+    "mutation_events": 4,
+    "repair": true,
+    "repair_passes": 3,
+    "elite_count": 2
+  },
+  "single_factor_groups": {
+    "penalty": {
+      "repair": false
+    },
+    "penalty_weak": {
+      "repair": false,
+      "lam": 2.0
+    },
+    "cx_gpx": {
+      "crossover": "gpx"
+    },
+    "mut_reset": {
+      "mutation": "reset"
+    },
+    "rep_k10": {
+      "k_max": 10
+    }
+  },
+  "baselines": {
+    "dsatur": "детерминированный",
+    "random_greedy": "2000 порядков",
+    "random_search": "60000 FE"
+  }
+}
